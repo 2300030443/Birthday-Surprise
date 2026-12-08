@@ -1,0 +1,669 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #761f2b;
+    color: #fff5ef;
+    min-height: 100vh;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.topbar {
+    height: 60px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4c171d;
+}
+
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.page-dots {
+    display: flex;
+    gap: 12px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: white;
+}
+
+#pageCount {
+    font-size: 12px;
+}
+
+/* PAGE NAVIGATION */
+
+.page {
+    display: none;
+    min-height: calc(100vh - 60px);
+    padding: 35px 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.page.active {
+    display: flex;
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PAGE 1 - ORIGINAL COVER */
+
+#page-0 {
+    background: #F6F4F0;
+    background-image:
+        radial-gradient(#d9aeb1 0.8px, transparent 0.8px);
+    background-size: 22px 22px;
+    color: #66222E;
+}
+
+.cover-container {
+    width: min(650px, 95%);
+    text-align: center;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cover-eyebrow {
+    color: #A15B63;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.cover-container h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 65px);
+    font-weight: 400;
+    color: #732526;
+    margin-bottom: 10px;
+}
+
+.cover-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: #66222E;
+    margin-bottom: 25px;
+}
+
+.cover-art {
+    width: min(420px, 90%);
+    height: 340px;
+    background: #732526;
+    border: 8px solid #201719;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 25px #0003;
+    overflow: hidden;
+}
+
+.gift-card {
+    width: 205px;
+    height: 255px;
+    background: #fbf5e9;
+    border: 2px solid #d8b9a9;
+    color: #66222E;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-4deg);
+    box-shadow: 5px 8px 15px #0004;
+    animation: cardFloat 3s ease-in-out infinite;
+}
+
+.gift-card > p:first-child {
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.gift-heart {
+    font-size: 45px;
+    color: #A15B63;
+    margin: 12px;
+}
+
+.gift-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.gift-message {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.sparkle, .flower {
+    position: absolute;
+    color: #f5d9d5;
+}
+
+.sparkle {
+    font-size: 30px;
+    animation: sparkleMove 2s ease-in-out infinite alternate;
+}
+
+.sparkle-one {
+    top: 30px;
+    left: 45px;
+}
+
+.sparkle-two {
+    top: 65px;
+    right: 45px;
+}
+
+.sparkle-three {
+    bottom: 35px;
+    right: 65px;
+}
+
+.flower {
+    font-size: 42px;
+    color: #e8b3ad;
+}
+
+.flower-one {
+    bottom: 30px;
+    left: 35px;
+}
+
+.flower-two {
+    top: 25px;
+    right: 30px;
+}
+
+.camera {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    font-size: 34px;
+    transform: rotate(12deg);
+}
+
+.cover-footer {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #A15B63;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+#page-0 .next-button {
+    background: #732526;
+    color: #fff5ef;
+}
+
+#page-0 .next-button:hover {
+    background: #A15B63;
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-4deg);
+    }
+    50% {
+        transform: translateY(-9px) rotate(-2deg);
+    }
+}
+
+@keyframes sparkleMove {
+    from {
+        opacity: .5;
+        transform: scale(.8) rotate(0deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.2) rotate(20deg);
+    }
+}
+
+/* COMMON BUTTON */
+
+.next-button {
+    background: #f8f2eb;
+    color: #6d202d;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    margin-top: 28px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.next-button:hover {
+    transform: scale(1.06);
+    background: #f2d4d8;
+}
+
+/* PAGE 2 - SCRAPBOOK */
+
+.book-container {
+    width: min(900px, 96%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.birthday-book {
+    width: 100%;
+    min-height: 440px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    background: #fffdf8;
+    color: #642b37;
+    border-radius: 10px;
+    box-shadow: 0 20px 45px #21050a70;
+}
+
+.book-page {
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    min-width: 0;
+}
+
+.left-page {
+    border-right: 1px solid #ded3ca;
+}
+
+.small-heading {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #98737a;
+}
+
+.left-page h2 {
+    font-family: 'Playfair Display', serif;
+    color: #a33b55;
+    font-size: 100px;
+    font-weight: 400;
+}
+
+.cake {
+    font-size: 27px;
+}
+
+.left-page h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    margin: 12px;
+}
+
+.book-message {
+    max-width: 250px;
+    color: #88777a;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.heart {
+    font-size: 25px;
+    color: #a33b55;
+}
+
+.rings {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    z-index: 2;
+}
+
+.rings span {
+    width: 19px;
+    height: 19px;
+    border: 4px solid #aaa;
+    border-radius: 50%;
+    background: #eee;
+}
+
+.favorite {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #a05b69;
+    margin-bottom: 15px;
+}
+
+.book-photo {
+    width: min(270px, 90%);
+    height: 240px;
+    padding: 9px;
+    background: white;
+    border: 5px solid #a33b55;
+    box-shadow: 0 5px 15px #0002;
+    transform: rotate(2deg);
+}
+
+.book-photo img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.love-note {
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #80636a;
+}
+
+.star {
+    position: absolute;
+    bottom: 12%;
+    right: 12%;
+    color: #b85c70;
+    font-size: 28px;
+}
+
+/* PAGE 3 - MEMORIES */
+
+.memory-page {
+    width: min(900px, 96%);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+}
+
+.memory-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35px;
+}
+
+.memory-photo {
+    width: 235px;
+    height: 175px;
+    background: white;
+    padding: 9px;
+    flex-shrink: 0;
+    box-shadow: 0 7px 18px #0005;
+}
+
+.memory-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-one {
+    transform: rotate(-6deg);
+}
+
+.photo-two {
+    transform: rotate(6deg);
+}
+
+.memory-text {
+    max-width: 390px;
+    color: #fff0e8;
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.second-row .memory-text {
+    text-align: right;
+}
+
+.memory-decoration {
+    text-align: center;
+    color: #f2a5ac;
+    font-size: 27px;
+    letter-spacing: 7px;
+}
+
+/* PAGE 4 - PHOTOBOOTH */
+
+.photobooth-page {
+    width: min(950px, 96%);
+    text-align: center;
+}
+
+.photobooth-page h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 6vw, 55px);
+    font-weight: 400;
+    margin: 12px 0;
+}
+
+.photobooth-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #f2dadd;
+    margin-bottom: 35px;
+}
+
+.photobooth-strip {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 15px;
+}
+
+.booth-photo {
+    position: relative;
+    width: 165px;
+    padding: 8px 8px 28px;
+    background: #fffdf8;
+    box-shadow: 0 8px 20px #0005;
+    transform: rotate(-4deg);
+}
+
+.booth-photo:nth-child(even) {
+    transform: rotate(4deg) translateY(12px);
+}
+
+.booth-photo img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.booth-photo span {
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    color: #a33b55;
+    font-size: 17px;
+}
+
+.booth-caption {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    margin-top: 30px;
+    color: #f7e2e3;
+}
+
+/* FLOATING HEARTS */
+
+#floatingHearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -30px;
+    color: #f2a5ac;
+    animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 620px) {
+
+    .topbar {
+        padding: 0 12px;
+    }
+
+    .brand {
+        font-size: 12px;
+    }
+
+    .page-dots {
+        gap: 7px;
+    }
+
+    .page {
+        padding: 25px 10px;
+    }
+
+    .cover-art {
+        height: 300px;
+    }
+
+    .gift-card {
+        width: 175px;
+        height: 225px;
+    }
+
+    .cover-subtitle {
+        font-size: 13px;
+    }
+
+    .birthday-book {
+        min-height: 340px;
+    }
+
+    .book-page {
+        padding: 20px 10px;
+    }
+
+    .left-page h2 {
+        font-size: 58px;
+    }
+
+    .left-page h3 {
+        font-size: 13px;
+    }
+
+    .book-message {
+        font-size: 10px;
+    }
+
+    .book-photo {
+        height: 165px;
+        width: 90%;
+        padding: 5px;
+        border-width: 3px;
+    }
+
+    .favorite, .love-note {
+        font-size: 10px;
+    }
+
+    .rings span {
+        width: 13px;
+        height: 13px;
+        border-width: 3px;
+    }
+
+    .memory-page {
+        gap: 30px;
+        padding: 8px;
+    }
+
+    .memory-row {
+        gap: 13px;
+    }
+
+    .memory-photo {
+        width: 43%;
+        height: 125px;
+        padding: 6px;
+    }
+
+    .memory-text {
+        width: 53%;
+        font-size: 10px;
+        line-height: 1.55;
+    }
+
+    .booth-photo {
+        width: 42%;
+    }
+
+    .booth-photo img {
+        height: 175px;
+    }
+}
+/* Adjust only Photo 2 */
+img[src="images/photo2.jpg"] {
+    object-fit: cover;
+    object-position: center 30%;
+}

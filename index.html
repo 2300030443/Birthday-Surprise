@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise 💘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">A little surprise ♡</div>
+
+    <div class="page-dots">
+        <button class="dot active" data-page="0"></button>
+        <button class="dot" data-page="1"></button>
+        <button class="dot" data-page="2"></button>
+        <button class="dot" data-page="3"></button>
+    </div>
+
+    <div id="pageCount">01 / 04</div>
+</header>
+
+<main>
+
+    <!-- PAGE 1: ORIGINAL BIRTHDAY COVER -->
+    <section class="page active" id="page-0">
+        <div class="cover-container">
+
+            <p class="cover-eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>Happy Birthday CC<3!</h1>
+
+            <p class="cover-subtitle">
+                To my favourite person in the world ♡
+            </p>
+
+            <div class="cover-art">
+
+                <span class="sparkle sparkle-one">✦</span>
+                <span class="sparkle sparkle-two">✧</span>
+                <span class="sparkle sparkle-three">✦</span>
+
+                <div class="gift-card">
+                    <p>OPEN ME</p>
+                    <div class="gift-heart">♡</div>
+                    <h2>For You</h2>
+                    <p class="gift-message">with all my love</p>
+                </div>
+
+                <span class="flower flower-one">✿</span>
+                <span class="flower flower-two">❀</span>
+                <span class="camera">📷</span>
+            </div>
+
+            <p class="cover-footer">
+                ♡
+            </p>
+
+            <button class="next-button" onclick="nextPage()">
+                Let's begin 💘
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PAGE 2: OPEN BIRTHDAY SCRAPBOOK -->
+    <section class="page" id="page-1">
+        <div class="book-container">
+
+            <div class="birthday-book">
+
+                <div class="book-page left-page">
+                    <p class="small-heading">On your special Day</p>
+
+                    <h2>22</h2>
+
+                    <div class="cake">🎂</div>
+
+                    <h3>Happy Birthday CC!</h3>
+
+                    <p class="book-message">
+                        Another year of being you, and you know 
+                        what just being beside you makes me the most 
+                        happiest person in the world.
+              .
+                    </p>
+
+                    <span class="heart">♡</span>
+                </div>
+
+                <div class="rings">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="book-page right-page">
+                    <p class="favorite">♡ Favorite Person</p>
+
+                    <div class="book-photo">
+                        <img src="images/photo1.jpg" alt="Favourite memory">
+                    </div>
+
+                    <p class="love-note">I love you!</p>
+                    <span class="star">✦</span>
+                </div>
+
+            </div>
+
+            <button class="next-button" onclick="nextPage()">
+                Turn the page →
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PAGE 3: MEMORIES AND LOVE LETTER -->
+    <section class="page" id="page-2">
+        <div class="memory-page">
+
+            <div class="memory-row">
+
+                <div class="memory-photo photo-one">
+                    <img src="images/photo2.jpg" alt="Our first memory">
+                </div>
+
+                <div class="memory-text">
+                    <p>
+                        Thankyou for coming into my life. You are the 
+                        best thing that ever happend to me and I don't 
+                        want to loose you forever. I know na prema nek epudu 
+                        antha kanipichaledhu emo mana relation that's because nen 
+                        antha expressive kadhu and em undhi life antha nathoney gah untav
+                        ani anukuney daani anthey nak ne antha prema lekha kadhu. Nek jurthundha konni months back nen full
+                        gah lenu ani godava padeyvallam nen emo konchem time aneydani
+                        ipudu see deni kosam godava padthunamo nen full gah ayiponu nv emo
+                        mana life kosam undali anukovatledhu. 
+                        
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="memory-row second-row">
+
+                <div class="memory-text">
+                    <p>
+                        You have shown me the best version of myself
+                        and I never said you this before but just being 
+                        with you makes me happiest you have become 
+                        my safe and comfiest place.You being in my life will somehow makes 
+                        my life more easier and happy. And I want to be there for 
+                        you for the rest of our lifes.Lastly I'm hopelessly in love with you and I don't even
+                        know what to do with you being in my life. and avunu All I want is
+                        kalisi undadam em cheyali entha try chesina chesthuna nv lekunda undadam 
+                        avvatledhu na valla ala ani ne feelings ki value ledhu ani kadhu artham cheskodaniki
+                        try chey nannu. Happiest Birthday CC and I want you
+                        to enjoy on your special day and You deserve everything in this world ♡
+                    </p>
+                </div>
+
+                <div class="memory-photo photo-two">
+                    <img src="images/photo3.jpg" alt="Our second memory">
+                </div>
+
+            </div>
+
+            <div class="memory-decoration">♡ &nbsp; ✧ &nbsp; ♡</div>
+
+            <button class="next-button" onclick="nextPage()">
+                More memories →
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PAGE 4: PHOTOBOOTH -->
+    <section class="page" id="page-3">
+        <div class="photobooth-page">
+
+            <p class="eyebrow">Little moments, forever memories</p>
+
+            <h2>Our Photo Booth ♡</h2>
+
+            <p class="photobooth-subtitle">
+                
+            </p>
+
+            <div class="photobooth-strip">
+
+                <div class="booth-photo">
+                    <img src="images/photo4.jpg" alt="Photo 1">
+                    <span>♡</span>
+                </div>
+
+                <div class="booth-photo">
+                    <img src="images/photo5.jpg" alt="Photo 2">
+                    <span>✦</span>
+                </div>
+
+                <div class="booth-photo">
+                    <img src="images/photo6.jpg" alt="Photo 3">
+                    <span>♡</span>
+                </div>
+
+                <div class="booth-photo">
+                    <img src="images/photo7.jpg" alt="Photo 4">
+                    <span>✧</span>
+                </div>
+
+            </div>
+
+            <p class="booth-caption">
+                Us Being Us ♡
+            </p>
+
+            <button class="next-button" onclick="goToPage(0)">
+                Back to the beginning ↶
+            </button>
+
+        </div>
+    </section>
+
+</main>
+
+<div id="floatingHearts"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
